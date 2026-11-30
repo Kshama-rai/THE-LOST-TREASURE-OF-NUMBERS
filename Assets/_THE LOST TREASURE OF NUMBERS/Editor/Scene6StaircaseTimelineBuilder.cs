@@ -160,30 +160,50 @@ public static class Scene6StaircaseTimelineBuilder
 
         // ---------------- warm stair lights (short range: only the staircase area) ----------------
         var lightsRoot = new GameObject(LightsName);
+        lightsRoot.SetActive(false);
+        lightsRoot.AddComponent<StaircaseLightingMood>();
         Undo.RegisterCreatedObjectUndo(lightsRoot, "Build Scene 6");
         Riser first = risers[0], top = risers[risers.Count - 1];
-        void PointLight(string n, Vector3 pos, float intensity, float range)
+        void PointLight(string n, Vector3 pos, Color color, float intensity, float range,
+            LightShadows shadows = LightShadows.None, float shadowStrength = 1f)
         {
             var go = new GameObject(n);
             go.transform.SetParent(lightsRoot.transform, false);
             go.transform.position = pos;
             var l = go.AddComponent<Light>();
             l.type = LightType.Point;
-            l.color = new Color(1f, 0.62f, 0.3f);
+            l.color = color;
             l.intensity = intensity;
             l.range = range;
-            l.shadows = LightShadows.None;
+            l.shadows = shadows;
+            l.shadowStrength = shadowStrength;
+            l.renderMode = LightRenderMode.ForcePixel;
             l.lightmapBakeType = LightmapBakeType.Realtime;   // never baked: no lightmap changes anywhere
         }
         float halfW = first.width * 0.5f;
-        PointLight("Torch_Left",  new Vector3(first.centre.x + halfW + 0.3f, first.bottom + 2.2f, first.centre.z + 0.6f), 1.8f, 6f);
-        PointLight("Torch_Right", new Vector3(first.centre.x - halfW - 0.3f, first.bottom + 2.2f, first.centre.z + 0.6f), 1.8f, 6f);
-        PointLight("Doorway_Glow", new Vector3(top.centre.x, top.top + 1.6f, top.centre.z - 0.8f), 2.2f, 7f);
+        PointLight("Torch_Left",
+            new Vector3(first.centre.x + halfW + 0.65f, first.bottom + 2.55f, first.centre.z + 0.35f),
+            new Color(1f, 0.49f, 0.12f), 4.2f, 4.3f);
+        PointLight("Torch_Right",
+            new Vector3(first.centre.x - halfW - 0.3f, first.bottom + 1.95f, first.centre.z + 1.4f),
+            new Color(1f, 0.56f, 0.18f), 2.8f, 4.1f);
+        PointLight("Doorway_Glow",
+            new Vector3(top.centre.x, top.top + 1.6f, top.centre.z),
+            new Color(1f, 0.67f, 0.25f), 4f, 3.4f);
+        PointLight("Step_Cream_Fill",
+            new Vector3(first.centre.x, first.bottom + 2.4554952f, first.centre.z + 1.84387f),
+            new Color(1f, 0.88f, 0.65f), 2.4f, 4.5f);
+        PointLight("Chamber_Warm_Fill",
+            new Vector3(first.centre.x + 0.195f, first.bottom + 3.0555f, first.centre.z + 4.14387f),
+            new Color(1f, 0.9f, 0.72f), 6f, 15f);
         lightsRoot.SetActive(false);
 
         // ---------------- small stone drum beside the staircase (learner's right) ----------------
         GameObject drum = MakeDrum(new Vector3(first.centre.x - halfW + 0.45f, first.bottom, first.centre.z + 1.0f));
         drum.SetActive(false);
+        var decoration = lightsRoot.AddComponent<StaircaseDecoration>();
+        decoration.statueSource = stair.parent.Find("Statue_arch")?.GetComponent<MeshFilter>();
+        decoration.originalDrum = drum.transform;
 
         // ---------------- player walk (keys appended after the recording) ----------------
         Vector3 offPos = playerTrack.infiniteClipOffsetPosition;
