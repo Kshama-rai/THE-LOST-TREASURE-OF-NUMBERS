@@ -99,48 +99,20 @@ public sealed class StaircaseDecoration : MonoBehaviour
                 new Vector3(0.025f, 0.49f, 0.025f), brass);
         }
 
-        var foliage = new GameObject("Fern and trailing ivy");
-        foliage.transform.SetParent(decoration.transform, false);
-        var vertices = new System.Collections.Generic.List<Vector3>();
-        var triangles = new System.Collections.Generic.List<int>();
-        for (int side = -1; side <= 1; side += 2)
+        // The flat procedural ivy/fern leaves were replaced by real photo plants with cutout (S6_Plants, made in the
+        // editor by Tools > Scene 6 > 1.), so nothing is generated here any more.
+        // Lag / flicker fix (Scene 6 restyle): no realtime lights here any more. The shrine and drum are lit by the
+        // baked Scene 6 lights through the S6_LightProbes, no shadows, and the small parts are drawn as one batch.
+        var batchable = new System.Collections.Generic.List<GameObject>();
+        foreach (Renderer r in decoration.GetComponentsInChildren<Renderer>(true))
         {
-            // Broad ivy leaves hang forward of the masonry.
-            for (int i = 0; i < 24; i++)
-            {
-                Vector3 centre = new Vector3(side * (2.55f + Mathf.Sin(i * 0.8f) * 0.15f),
-                    5.65f - i * 0.13f, -0.65f);
-                AddLeaf(vertices, triangles, centre,
-                    new Vector3(side * (i % 2 == 0 ? 0.3f : -0.27f), -0.25f, 0.06f), 0.14f);
-            }
-            // Fern fronds carry paired, pointed leaflets along a curved stem.
-            for (int frond = 0; frond < 7; frond++)
-            {
-                float angle = frond * 0.7f;
-                Vector3 root = new Vector3(side * 2.55f, 0.05f, 0.5f);
-                Vector3 reach = new Vector3(Mathf.Cos(angle) * 0.6f, 0.9f, Mathf.Sin(angle) * 0.5f);
-                for (int pair = 1; pair <= 10; pair++)
-                {
-                    float t = pair / 11f;
-                    Vector3 centre = root + reach * t - Vector3.up * (t * t * 0.3f);
-                    float length = Mathf.Sin(t * Mathf.PI) * 0.28f;
-                    for (int branch = -1; branch <= 1; branch += 2)
-                        AddLeaf(vertices, triangles, centre,
-                            new Vector3(branch * length, 0.07f, 0.045f), length * 0.23f);
-                }
-            }
+            r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+            r.receiveShadows = false;
+            MeshFilter mf = r.GetComponent<MeshFilter>();
+            if (mf != null && mf.sharedMesh != null && mf.sharedMesh.isReadable) batchable.Add(r.gameObject);
         }
-        var mesh = new Mesh { name = "Curved fern and ivy leaves" };
-        mesh.SetVertices(vertices);
-        mesh.SetTriangles(triangles, 0);
-        var normals = new Vector3[vertices.Count];
-        for (int i = 0; i < normals.Length; i++) normals[i] = Vector3.forward;
-        mesh.normals = normals;
-        mesh.RecalculateBounds();
-        foliage.AddComponent<MeshFilter>().sharedMesh = mesh;
-        foliage.AddComponent<MeshRenderer>().sharedMaterial = leaf;
-        AddLight("Shrine amber light", new Vector3(2.65f, 2.4f, 0f), new Color(1f, 0.58f, 0.19f), 3.4f);
-        AddLight("Drum warm light", new Vector3(-2.5f, 2f, 1f), new Color(1f, 0.73f, 0.4f), 2.2f);
+        if (Application.isPlaying && batchable.Count > 1)
+            StaticBatchingUtility.Combine(batchable.ToArray(), decoration);
     }
 
     private static void AddLeaf(System.Collections.Generic.List<Vector3> vertices,
