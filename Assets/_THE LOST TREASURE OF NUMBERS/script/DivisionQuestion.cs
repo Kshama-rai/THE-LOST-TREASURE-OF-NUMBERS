@@ -21,6 +21,10 @@ public class DivisionQuestion : MonoBehaviour
     public AudioSource audioSource;
     public AudioClip wrongAudio;
     public AudioClip correctAudio;
+    [SerializeField, Range(0f, 1f)]
+    private float correctAnswerVolume = 1f;
+    [SerializeField, Range(0f, 1f)]
+    private float wrongAnswerVolume = 1f;
 
     [Header("Timeline")]
     public PlayableDirector nextTimeline;
@@ -98,7 +102,7 @@ public class DivisionQuestion : MonoBehaviour
             SetColor(selectedAnswer, wrongColor);
 
             if (audioSource != null && wrongAudio != null)
-                audioSource.PlayOneShot(wrongAudio);
+                audioSource.PlayOneShot(wrongAudio, wrongAnswerVolume);
 
             Debug.Log("Wrong Answer");
 
@@ -111,7 +115,7 @@ public class DivisionQuestion : MonoBehaviour
         SetColor(selectedAnswer, correctColor);
 
         if (audioSource != null && correctAudio != null)
-            audioSource.PlayOneShot(correctAudio);
+            audioSource.PlayOneShot(correctAudio, correctAnswerVolume);
 
         Debug.Log("Correct Answer");
 

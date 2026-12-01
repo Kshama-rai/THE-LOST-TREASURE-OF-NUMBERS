@@ -131,7 +131,7 @@ public static class Scene9GuardianQuizBuilder
         float ground = GroundY(scene, tabletPos, root.transform, s8.transform);
         tabletPos.y = ground;
         Vector3 toTablet = tabletPos - QuizView; toTablet.y = 0f;
-        Quaternion facing = Quaternion.LookRotation(toTablet.normalized, Vector3.up);   // readable looking along +forward
+        Quaternion facing = Quaternion.Euler(0f, 180f, 0f);   // straight, like the quiz panels (not turned towards the learner)
 
         Material stone = AssetDatabase.LoadAssetAtPath<Material>(Root + "Scene8_SecretOfTheSun/S8_Sandstone.mat");
         Material goldTrim = AssetDatabase.LoadAssetAtPath<Material>(Root + "scene3/Scene5/S5_GoldTrim.mat");
@@ -174,13 +174,19 @@ public static class Scene9GuardianQuizBuilder
         }
 
         // question UIs (one prefab each, same look as the Scene 5/6 questions), placed on the tablet face
+        // all five panels sit in ONE straight holder in front of the tablet (not on the turned tablet): move only the holder
+        var panels = new GameObject(Scene9QuizPanelsStraight.HolderName).transform;
+        panels.SetParent(root.transform, false);
+        Vector3 toLearnerFlat = QuizView - tabletPos; toLearnerFlat.y = 0f; toLearnerFlat.Normalize();
+        panels.position = tablet.TransformPoint(new Vector3(0f, slabCY + 0.1f, fz - 0.05f));   // flush on the (straight) tablet face
+        panels.rotation = Quaternion.Euler(0f, 180f, 0f);   // straight, faces the learner
         var uis = new GameObject[5];
         for (int i = 0; i < 5; i++)
         {
             uis[i] = QuestionUi(i, Questions[i], right, wrong, director, mainSrc);
             if (uis[i] == null) { Debug.LogError("[S9] Could not build the question UI " + (i + 1)); return; }
-            uis[i].transform.SetParent(tablet, false);
-            uis[i].transform.localPosition = new Vector3(0f, slabCY + 0.1f, fz - 0.05f);
+            uis[i].transform.SetParent(panels, false);
+            uis[i].transform.localPosition = Vector3.zero;
             uis[i].transform.localRotation = Quaternion.identity;
             uis[i].transform.localScale = Vector3.one * 0.00108f;
         }

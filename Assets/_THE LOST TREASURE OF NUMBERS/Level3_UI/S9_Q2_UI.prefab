@@ -249,6 +249,8 @@ MonoBehaviour:
   audioSource: {fileID: 0}
   wrongAudio: {fileID: 8300000, guid: 02139cdd67ae85b418dade70f97b3a13, type: 3}
   correctAudio: {fileID: 8300000, guid: 2049ddcb0b7d4a449888034ca5de34ca, type: 3}
+  correctAnswerVolume: 0.16
+  wrongAnswerVolume: 0.12
   nextTimeline: {fileID: 0}
 --- !u!1 &930420905248963118
 GameObject:
