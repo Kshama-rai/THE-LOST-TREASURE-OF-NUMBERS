@@ -16,6 +16,8 @@ public class TimelineUIHighlighter : MonoBehaviour
 
     public float scaleAmount = 1.08f;
 
+    [SerializeField] private Graphic targetGraphic;
+
     private Graphic[] graphics;
 
     private Color[] originalColors;
@@ -26,8 +28,9 @@ public class TimelineUIHighlighter : MonoBehaviour
 
     private void Awake()
     {
-        // Find ALL UI graphics on this object and its children.
-        graphics = GetComponentsInChildren<Graphic>(true);
+        graphics = targetGraphic != null
+            ? new[] { targetGraphic }
+            : GetComponentsInChildren<Graphic>(true);
 
         originalColors = new Color[graphics.Length];
 

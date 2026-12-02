@@ -8,6 +8,8 @@ using UnityEngine.Playables;
 public class CounterPairAnimation : MonoBehaviour,
     IPointerClickHandler
 {
+    [SerializeField] private PuzzleAppearAudio appearAudio;
+
     [Header("Timeline")]
     public PlayableDirector timeline;
     public bool resumeTimeline = true;
@@ -648,6 +650,24 @@ public class CounterPairAnimation : MonoBehaviour,
             min.z - Mathf.Abs(borderForwardOffset)
         );
 
+        if (isUnpaired && !playerCamera.orthographic)
+        {
+            // Keep the ring on the ball's sightline when bringing it forward.
+            Vector3 cameraLocal = inverseRotation *
+                (playerCamera.transform.position - origin);
+            float ballDepth = (min.z + max.z) * 0.5f - cameraLocal.z;
+            float ringDepth = center.z - cameraLocal.z;
+
+            if (ballDepth > 0f && ringDepth > 0f)
+            {
+                float depthRatio = ringDepth / ballDepth;
+                center.x = Mathf.LerpUnclamped(cameraLocal.x, center.x, depthRatio);
+                center.y = Mathf.LerpUnclamped(cameraLocal.y, center.y, depthRatio);
+                width *= depthRatio;
+                height *= depthRatio;
+            }
+        }
+
         GameObject border = new GameObject(
             isUnpaired
                 ? "Purple Unpaired Border"
@@ -906,6 +926,8 @@ public class CounterPairAnimation : MonoBehaviour,
         obj.transform.localScale = Vector3.zero;
 
         obj.SetActive(true);
+        if (obj.activeInHierarchy)
+            appearAudio?.Play();
 
         float elapsed = 0f;
 

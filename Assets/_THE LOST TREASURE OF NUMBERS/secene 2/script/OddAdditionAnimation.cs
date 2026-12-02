@@ -5,6 +5,8 @@ using UnityEngine;
 
 public class OddAdditionAnimation : MonoBehaviour
 {
+    [SerializeField] private PuzzleAppearAudio appearAudio;
+
     [Header("Board")]
     public GameObject firstBoard;
 
@@ -259,7 +261,6 @@ public class OddAdditionAnimation : MonoBehaviour
 
     // =====================================
     // SECOND ROW - ODD + ODD + ODD
-    // NO CHANGE
     // =====================================
 
     IEnumerator SecondActivitySequence()
@@ -286,9 +287,8 @@ public class OddAdditionAnimation : MonoBehaviour
 
         yield return Appear(secondArrow);
 
-        // TWO RIGHT BALLS
-
-        yield return AppearBalls(
+        // First two result balls appear together.
+        yield return AppearBallsTogether(
             secondRowBalls
         );
 
@@ -357,7 +357,7 @@ public class OddAdditionAnimation : MonoBehaviour
             balls[i].transform.localScale =
                 Vector3.zero;
 
-            balls[i].SetActive(true);
+            ShowObject(balls[i]);
         }
 
         float elapsed = 0f;
@@ -420,7 +420,7 @@ public class OddAdditionAnimation : MonoBehaviour
 
         obj.transform.localScale = Vector3.zero;
 
-        obj.SetActive(true);
+        ShowObject(obj);
 
         float elapsed = 0f;
 
@@ -547,7 +547,7 @@ public class OddAdditionAnimation : MonoBehaviour
     {
         if (generatedHighlight != null)
         {
-            generatedHighlight.SetActive(true);
+            ShowObject(generatedHighlight);
             return;
         }
 
@@ -558,6 +558,8 @@ public class OddAdditionAnimation : MonoBehaviour
             verticalOffset,
             forwardOffset
         );
+        if (generatedHighlight != null && generatedHighlight.activeInHierarchy)
+            appearAudio?.Play();
     }
 
     // =====================================
@@ -599,6 +601,8 @@ public class OddAdditionAnimation : MonoBehaviour
         if (generatedSecondHighlight != null)
         {
             generatedSecondHighlight.SetActive(true);
+            if (generatedSecondHighlight.activeInHierarchy)
+                appearAudio?.Play();
 
             Debug.Log(
                 "Second Row Highlight Created"
@@ -917,8 +921,13 @@ public class OddAdditionAnimation : MonoBehaviour
 
     void ShowObject(GameObject obj)
     {
-        if (obj != null)
-            obj.SetActive(true);
+        if (obj == null)
+            return;
+
+        bool wasVisible = obj.activeInHierarchy;
+        obj.SetActive(true);
+        if (!wasVisible && obj.activeInHierarchy)
+            appearAudio?.Play();
     }
 
     void ShowObjects(GameObject[] objects)

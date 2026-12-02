@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class BoardBallAppear : MonoBehaviour
 {
+    [SerializeField] private PuzzleAppearAudio appearAudio;
+
     [Header("Board Object")]
     public GameObject board;
 
@@ -97,6 +99,8 @@ public class BoardBallAppear : MonoBehaviour
     {
         obj.transform.localScale = Vector3.zero;
         obj.SetActive(true);
+        if (obj.activeInHierarchy)
+            appearAudio?.Play();
 
         float elapsed = 0f;
 
