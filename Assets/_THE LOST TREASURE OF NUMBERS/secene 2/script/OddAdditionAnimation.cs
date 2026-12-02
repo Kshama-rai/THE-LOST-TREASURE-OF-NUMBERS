@@ -198,15 +198,16 @@ public class OddAdditionAnimation : MonoBehaviour
         yield return Appear(firstBoard);
 
         yield return Appear(firstText);
+        yield return new WaitForSecondsRealtime(0.4f);
 
-        // Reveal the screen-right pair together.
-        yield return AppearBallsTogether(firstRowBalls);
+        // Reveal the screen-left balls one by one.
+        yield return AppearBalls(firstOriginalBalls);
 
         firstArrowAppeared = true;
         yield return Appear(firstArrow);
 
-        // Reveal the screen-left balls one by one.
-        yield return AppearBalls(firstOriginalBalls);
+        // Reveal the screen-right pair together.
+        yield return AppearBallsTogether(firstRowBalls);
 
         // FIRST GOLDEN HIGHLIGHT
 

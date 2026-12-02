@@ -77,7 +77,11 @@ public class ExitMenu : MonoBehaviour
         if (PlayerPrefs.HasKey("TeacherControl"))
             teacherControl = PlayerPrefs.GetInt("TeacherControl") == 1;
 
-        gameViewEncoder = GameObject.Find("GameViewEncoder").GetComponent<GameViewEncoder>();
+        //gameViewEncoder = GameObject.Find("GameViewEncoder").GetComponent<GameViewEncoder>();
+        // GameViewEncoder is optional: only needed for Teacher mode streaming.
+        GameObject gameViewEncoderObj = GameObject.Find("GameViewEncoder");
+        if (gameViewEncoderObj != null)
+            gameViewEncoder = gameViewEncoderObj.GetComponent<GameViewEncoder>();
 
         audioPlaying = new List<bool>();
         audioPlaying.Clear();
@@ -127,7 +131,11 @@ public class ExitMenu : MonoBehaviour
 
     void LateUpdate()
     {
-        if (PlayerPrefs.HasKey("Label"))
+        //if (PlayerPrefs.HasKey("Label"))
+        //{
+        //   gameViewEncoder.label = PlayerPrefs.GetInt("Label");
+        //}
+        if (gameViewEncoder != null && PlayerPrefs.HasKey("Label"))
         {
             gameViewEncoder.label = PlayerPrefs.GetInt("Label");
         }
@@ -259,7 +267,7 @@ public class ExitMenu : MonoBehaviour
             _DisableObjects[i].SetActive(false);
         }
 
-        SoundManager.sManager.PlayClickSound();
+       // SoundManager.sManager.PlayClickSound();
         if (m_moveController)
         {
             cStatus = m_moveController.enabled;
@@ -331,13 +339,13 @@ public class ExitMenu : MonoBehaviour
 
     public void GOHome()
     {
-        SoundManager.sManager.PlayClickSound();
+       // SoundManager.sManager.PlayClickSound();
         Application.Quit();
     }
 
     public void GoToMainMenu()
     {
-        SoundManager.sManager.PlayClickSound();
+        //SoundManager.sManager.PlayClickSound();
         ResumeLevel();
         Loader.LoadScene("MainMenu");
     }
