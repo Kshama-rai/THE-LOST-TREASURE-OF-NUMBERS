@@ -14990,7 +14990,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -29915,7 +29915,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -61325,7 +61325,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 128020436}
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.19483936, y: 2.6415024, z: -151.91523}
+  m_LocalPosition: {x: -0.19483936, y: 2.6415024, z: -151.91524}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 486198425}
@@ -61624,7 +61624,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -108144,7 +108144,7 @@ MonoBehaviour:
   m_material: {fileID: 0}
   m_sharedMaterial: {fileID: 0}
   m_isDefaultMaterial: 0
-  m_padding: 2.582
+  m_padding: 2.996
   m_canvasRenderer: {fileID: 253180051}
   m_TextComponent: {fileID: 4289016414284255681}
   m_materialReferenceIndex: 1
@@ -138999,7 +138999,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -275362,7 +275362,7 @@ MonoBehaviour:
   m_material: {fileID: 0}
   m_sharedMaterial: {fileID: 0}
   m_isDefaultMaterial: 0
-  m_padding: 2.582
+  m_padding: 2.996
   m_canvasRenderer: {fileID: 804120009}
   m_TextComponent: {fileID: 1425483814}
   m_materialReferenceIndex: 1
@@ -300982,7 +300982,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -366132,7 +366132,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -375969,7 +375969,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1193307216}
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.19485599, y: 4.0785913, z: -153.71159}
+  m_LocalPosition: {x: -0.19485599, y: 4.0785913, z: -153.7116}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 1557058172}
@@ -376031,7 +376031,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -391108,7 +391108,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -424140,7 +424140,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: 186bd158ce9f70449be2dba027ea82fd, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.552
+  m_Volume: 0.507
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -424342,7 +424342,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1388978788}
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.19521487, y: 1.6834444, z: -150.72471}
+  m_LocalPosition: {x: -0.19521487, y: 1.6834444, z: -150.72472}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 1462340324}
@@ -429851,7 +429851,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1416005738}
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.19474205, y: 4.0799356, z: -153.69163}
+  m_LocalPosition: {x: -0.19474205, y: 4.0799356, z: -153.69164}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 2034127374}
@@ -487038,7 +487038,7 @@ MonoBehaviour:
   m_outlineColor:
     serializedVersion: 2
     rgba: 4278190080
-  m_fontSize: 3.3
+  m_fontSize: 2.55
   m_fontSizeBase: 3.3
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -510117,7 +510117,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -516079,7 +516079,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -549154,7 +549154,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -564541,7 +564541,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: af0e33a1b1f847f4f80e106592282d96, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.048
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -624812,6 +624812,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: S9_Q3_UI
       objectReference: {fileID: 0}
+    - target: {fileID: 4045263037192125893, guid: 81571645dc5cc854183394bf46d53654,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4667022422329839882, guid: 81571645dc5cc854183394bf46d53654,
         type: 3}
       propertyPath: m_fontAsset
@@ -624941,10 +624946,6 @@ PrefabInstance:
     - target: {fileID: 7458727147666771369, guid: 81571645dc5cc854183394bf46d53654,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4045263037192125893, guid: 81571645dc5cc854183394bf46d53654, type: 3}
-      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -760871,6 +760872,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: S9_Q5_UI
       objectReference: {fileID: 0}
+    - target: {fileID: 4230347340792519426, guid: 7f83bb5c5d4e3d043a8842d140e5b0c5,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5998262969455711410, guid: 7f83bb5c5d4e3d043a8842d140e5b0c5,
         type: 3}
       propertyPath: m_fontAsset
@@ -760896,10 +760902,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_AdditionalShaderChannelsFlag
       value: 25
-      objectReference: {fileID: 0}
-    - target: {fileID: 4230347340792519426, guid: 7f83bb5c5d4e3d043a8842d140e5b0c5, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7f83bb5c5d4e3d043a8842d140e5b0c5, type: 3}
@@ -761290,7 +761292,7 @@ PrefabInstance:
     - target: {fileID: 8017298233058903419, guid: b54eddc2fc992f54b95db7a027f3eccf,
         type: 3}
       propertyPath: m_padding
-      value: 2.582
+      value: 2.996
       objectReference: {fileID: 0}
     - target: {fileID: 8017298233058903419, guid: b54eddc2fc992f54b95db7a027f3eccf,
         type: 3}
@@ -761740,6 +761742,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: S9_Q1_UI
       objectReference: {fileID: 0}
+    - target: {fileID: 2742692487916219470, guid: b77771b62e9426640ba537b727f04a38,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3476524388055871814, guid: b77771b62e9426640ba537b727f04a38,
         type: 3}
       propertyPath: audioSource
@@ -761765,10 +761772,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_AdditionalShaderChannelsFlag
       value: 25
-      objectReference: {fileID: 0}
-    - target: {fileID: 2742692487916219470, guid: b77771b62e9426640ba537b727f04a38, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b77771b62e9426640ba537b727f04a38, type: 3}
@@ -762087,6 +762090,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: S9_Q2_UI
       objectReference: {fileID: 0}
+    - target: {fileID: 739276444692031847, guid: 08c52214a3654c04bab604d84a1033cd,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1785177098955157962, guid: 08c52214a3654c04bab604d84a1033cd,
         type: 3}
       propertyPath: m_Pivot.x
@@ -762258,10 +762266,6 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -1044.3
       objectReference: {fileID: 0}
-    - target: {fileID: 739276444692031847, guid: 08c52214a3654c04bab604d84a1033cd, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 08c52214a3654c04bab604d84a1033cd, type: 3}
 --- !u!1 &5847785567178742977 stripped
@@ -762353,6 +762357,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: S9_Q4_UI
+      objectReference: {fileID: 0}
+    - target: {fileID: 6677718354281230528, guid: f30bfa331e60f5e46b7ed07630f6b596,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6935230682083424984, guid: f30bfa331e60f5e46b7ed07630f6b596,
         type: 3}
@@ -762488,10 +762497,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_AdditionalShaderChannelsFlag
       value: 25
-      objectReference: {fileID: 0}
-    - target: {fileID: 6677718354281230528, guid: f30bfa331e60f5e46b7ed07630f6b596, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f30bfa331e60f5e46b7ed07630f6b596, type: 3}

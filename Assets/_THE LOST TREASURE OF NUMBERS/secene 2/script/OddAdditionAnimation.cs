@@ -197,24 +197,16 @@ public class OddAdditionAnimation : MonoBehaviour
 
         yield return Appear(firstBoard);
 
-        // LEFT TWO BALLS APPEAR ONE BY ONE
+        yield return Appear(firstText);
 
-        yield return AppearBalls(
-            firstOriginalBalls
-        );
-
-        // FIRST ARROW
+        // Reveal the screen-right pair together.
+        yield return AppearBallsTogether(firstRowBalls);
 
         firstArrowAppeared = true;
-
         yield return Appear(firstArrow);
 
-        // RIGHT TWO BALLS APPEAR TOGETHER
-        // NEW CHANGE
-
-        yield return AppearBallsTogether(
-            firstRowBalls
-        );
+        // Reveal the screen-left balls one by one.
+        yield return AppearBalls(firstOriginalBalls);
 
         // FIRST GOLDEN HIGHLIGHT
 
@@ -223,10 +215,6 @@ public class OddAdditionAnimation : MonoBehaviour
         yield return new WaitForSecondsRealtime(
             delayAfterPairHighlight
         );
-
-        // FIRST TEXT
-
-        yield return Appear(firstText);
     }
 
     // =====================================
@@ -269,6 +257,8 @@ public class OddAdditionAnimation : MonoBehaviour
 
         HideSecondRow();
 
+        yield return Appear(secondText);
+
         // FIRST TWO LEFT BALLS
 
         yield return AppearBalls(
@@ -309,10 +299,6 @@ public class OddAdditionAnimation : MonoBehaviour
         yield return Appear(
             thirdResultBall
         );
-
-        // SECOND TEXT
-
-        yield return Appear(secondText);
     }
 
     // =====================================

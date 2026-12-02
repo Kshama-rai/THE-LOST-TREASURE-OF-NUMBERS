@@ -23393,10 +23393,10 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 158.8000030517578
+    m_Start: 183.32734985351564
     m_ClipIn: 0
     m_Asset: {fileID: 7140321522786165580}
-    m_Duration: 38.4659176540375
+    m_Duration: 13.938570852279668
     m_TimeScale: 1
     m_ParentTrack: {fileID: 2278369759628942241}
     m_EaseInDuration: 0
@@ -34058,7 +34058,7 @@ MonoBehaviour:
   m_Version: 3
   m_AnimClip: {fileID: 0}
   m_Locked: 0
-  m_Muted: 0
+  m_Muted: 1
   m_CustomPlayableFullTypename: 
   m_Curves: {fileID: 0}
   m_Parent: {fileID: 3589335951624652272}

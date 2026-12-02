@@ -61,6 +61,7 @@ public class CounterPairAnimation : MonoBehaviour,
     [Header("Audio Settings")]
     public AudioSource audioSource;
     public AudioClip clickAudio;
+    [SerializeField, Range(0f, 1f)] private float clickVolume = 1f;
     public AudioClip pairAudio;
     public AudioClip explanationVoiceOver;
 
@@ -269,7 +270,7 @@ public class CounterPairAnimation : MonoBehaviour,
 
     IEnumerator PairSequence()
     {
-        PlaySound(clickAudio);
+        PlaySound(clickAudio, clickVolume);
 
         // FIRST ARROW
 
@@ -960,11 +961,11 @@ public class CounterPairAnimation : MonoBehaviour,
     // AUDIO
     // =========================================
 
-    void PlaySound(AudioClip clip)
+    void PlaySound(AudioClip clip, float volume = 1f)
     {
         if (audioSource != null && clip != null)
         {
-            audioSource.PlayOneShot(clip);
+            audioSource.PlayOneShot(clip, volume);
         }
     }
 
