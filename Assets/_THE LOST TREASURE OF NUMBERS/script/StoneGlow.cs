@@ -16,11 +16,16 @@ public class StoneGlow : MonoBehaviour
     [Header("Outline Shader")]
     public Shader outlineShader;
     [SerializeField] private Shader stereoOutlineShader;
+    [SerializeField] private Material stereoGlowMaterial;
 
 #if UNITY_ANDROID && !UNITY_EDITOR
     private MeshRenderer stereoOutlineSource;
     private MeshRenderer stereoOutlineRenderer;
     private Material stereoOutlineMaterial;
+    private Material originalStoneMaterial;
+    private MaterialPropertyBlock originalStoneProperties;
+    private MaterialPropertyBlock glowStoneProperties;
+    private static readonly int EmissionColor = Shader.PropertyToID("_EmissionColor");
 #endif
 
     [Header("Scene View Settings")]
@@ -87,9 +92,19 @@ public class StoneGlow : MonoBehaviour
         }
 
 #if UNITY_ANDROID && !UNITY_EDITOR
-        if (stereoOutlineShader != null)
+        if (stereoGlowMaterial != null)
         {
-            initialized = InitializeStereoOutline();
+            stereoOutlineSource = stoneObject.GetComponent<MeshRenderer>();
+            initialized = stereoOutlineSource != null;
+            if (!initialized)
+            {
+                Debug.LogError("Cannot find the stereo glow stone renderer.", this);
+                return;
+            }
+
+            originalStoneProperties = new MaterialPropertyBlock();
+            glowStoneProperties = new MaterialPropertyBlock();
+            InitializeStereoOutline();
             return;
         }
 #endif
@@ -148,16 +163,12 @@ public class StoneGlow : MonoBehaviour
     }
 
 #if UNITY_ANDROID && !UNITY_EDITOR
-    private bool InitializeStereoOutline()
+    private void InitializeStereoOutline()
     {
         MeshFilter sourceFilter = stoneObject.GetComponent<MeshFilter>();
-        MeshRenderer sourceRenderer = stoneObject.GetComponent<MeshRenderer>();
         if (sourceFilter == null || sourceFilter.sharedMesh == null ||
-            sourceRenderer == null || !stereoOutlineShader.isSupported)
-        {
-            Debug.LogError("Cannot initialize the stereo stone outline.", this);
-            return false;
-        }
+            stereoOutlineShader == null || !stereoOutlineShader.isSupported)
+            return;
 
         var outline = new GameObject("Stone Stereo Outline");
         outline.SetActive(false);
@@ -177,15 +188,19 @@ public class StoneGlow : MonoBehaviour
         for (int i = 0; i < materials.Length; i++)
             materials[i] = stereoOutlineMaterial;
         stereoOutlineRenderer.sharedMaterials = materials;
-        stereoOutlineSource = sourceRenderer;
-        return true;
     }
 
-    private void UpdateStereoOutline()
+    private void UpdateStereoGlow()
     {
-        stereoOutlineRenderer.enabled = stereoOutlineSource.enabled;
-        Color color = glowColor * (GetGlowBrightness() * 0.45f);
-        stereoOutlineMaterial.SetColor("_GlowColor", color);
+        float strength = Mathf.Clamp(GetGlowBrightness() * 0.55f, 0.9f, 3f);
+        glowStoneProperties.SetColor(EmissionColor, glowColor * strength);
+        stereoOutlineSource.SetPropertyBlock(glowStoneProperties);
+
+        if (stereoOutlineRenderer != null)
+        {
+            stereoOutlineRenderer.enabled = stereoOutlineSource.enabled;
+            stereoOutlineMaterial.SetColor("_GlowColor", glowColor * (strength * 0.5f));
+        }
     }
 #endif
 
@@ -202,8 +217,8 @@ public class StoneGlow : MonoBehaviour
     void LateUpdate()
     {
 #if UNITY_ANDROID && !UNITY_EDITOR
-        if (isGlowing && stereoOutlineRenderer != null)
-            UpdateStereoOutline();
+        if (isGlowing && stereoOutlineSource != null)
+            UpdateStereoGlow();
 #endif
 #if UNITY_EDITOR
 
@@ -532,14 +547,19 @@ public class StoneGlow : MonoBehaviour
         if (!initialized)
             return;
 
-        isGlowing = true;
 #if UNITY_ANDROID && !UNITY_EDITOR
-        if (stereoOutlineRenderer != null)
+        if (!isGlowing && stereoOutlineSource != null)
         {
-            UpdateStereoOutline();
-            stereoOutlineRenderer.gameObject.SetActive(true);
+            originalStoneMaterial = stereoOutlineSource.sharedMaterial;
+            stereoOutlineSource.GetPropertyBlock(originalStoneProperties);
+            stereoOutlineSource.GetPropertyBlock(glowStoneProperties);
+            stereoOutlineSource.sharedMaterial = stereoGlowMaterial;
+            UpdateStereoGlow();
+            if (stereoOutlineRenderer != null)
+                stereoOutlineRenderer.gameObject.SetActive(true);
         }
 #endif
+        isGlowing = true;
 
 #if UNITY_EDITOR
         SceneView.RepaintAll();
@@ -552,11 +572,16 @@ public class StoneGlow : MonoBehaviour
 
     public void StopGlow()
     {
-        isGlowing = false;
 #if UNITY_ANDROID && !UNITY_EDITOR
-        if (stereoOutlineRenderer != null)
-            stereoOutlineRenderer.gameObject.SetActive(false);
+        if (isGlowing && stereoOutlineSource != null)
+        {
+            stereoOutlineSource.sharedMaterial = originalStoneMaterial;
+            stereoOutlineSource.SetPropertyBlock(originalStoneProperties);
+            if (stereoOutlineRenderer != null)
+                stereoOutlineRenderer.gameObject.SetActive(false);
+        }
 #endif
+        isGlowing = false;
 #if UNITY_EDITOR
         SceneView.RepaintAll();
 #endif

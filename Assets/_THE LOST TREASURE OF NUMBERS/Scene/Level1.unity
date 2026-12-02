@@ -43933,15 +43933,16 @@ MonoBehaviour:
   stoneObject: {fileID: 1977620196}
   playerCamera: {fileID: 1089991702}
   outlineShader: {fileID: 4800000, guid: bf121e7eb9102364f8462e9783b4a2a2, type: 3}
-  stereoOutlineShader: {fileID: 4800000, guid: c90fd4fd71ab417a924463a6234353f5, type: 3}
+  stereoOutlineShader: {fileID: 0}
+  stereoGlowMaterial: {fileID: 2100000, guid: 35be08f98d0b479db8c80ec6da0cdc59, type: 2}
   showInSceneView: 1
   sceneViewFlipMaskY: 1
   flipMaskY: 1
   glowColor: {r: 0.5019608, g: 0.111069754, b: 0.011764707, a: 1}
   outlineWidth: 1.35
   glowRadius: 8
-  glowIntensity: 1.5
-  pulseGlow: 1
+  glowIntensity: 2.5
+  pulseGlow: 0
   pulseSpeed: 2
   minimumBrightness: 0.9
   maximumBrightness: 5
@@ -243845,7 +243846,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1104016823}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0.03}
+  m_LocalPosition: {x: 0, y: 0, z: -0.025}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1497420839}
@@ -278005,15 +278006,16 @@ MonoBehaviour:
   stoneObject: {fileID: 7308866472892621544}
   playerCamera: {fileID: 1089991702}
   outlineShader: {fileID: 4800000, guid: bf121e7eb9102364f8462e9783b4a2a2, type: 3}
-  stereoOutlineShader: {fileID: 4800000, guid: c90fd4fd71ab417a924463a6234353f5, type: 3}
+  stereoOutlineShader: {fileID: 0}
+  stereoGlowMaterial: {fileID: 2100000, guid: 4fdef91012b6444aade91156749a64c0, type: 2}
   showInSceneView: 1
   sceneViewFlipMaskY: 1
   flipMaskY: 1
   glowColor: {r: 0.5019608, g: 0.111069754, b: 0.011764707, a: 1}
   outlineWidth: 1.35
   glowRadius: 8
-  glowIntensity: 1.5
-  pulseGlow: 1
+  glowIntensity: 2.5
+  pulseGlow: 0
   pulseSpeed: 2
   minimumBrightness: 0.9
   maximumBrightness: 5
@@ -356215,15 +356217,16 @@ MonoBehaviour:
   stoneObject: {fileID: 8039491178521566527}
   playerCamera: {fileID: 1089991702}
   outlineShader: {fileID: 4800000, guid: bf121e7eb9102364f8462e9783b4a2a2, type: 3}
-  stereoOutlineShader: {fileID: 4800000, guid: c90fd4fd71ab417a924463a6234353f5, type: 3}
+  stereoOutlineShader: {fileID: 0}
+  stereoGlowMaterial: {fileID: 2100000, guid: 35be08f98d0b479db8c80ec6da0cdc59, type: 2}
   showInSceneView: 1
   sceneViewFlipMaskY: 1
   flipMaskY: 1
   glowColor: {r: 0.5019608, g: 0.111069754, b: 0.011764707, a: 1}
   outlineWidth: 1.35
   glowRadius: 8
-  glowIntensity: 1.5
-  pulseGlow: 1
+  glowIntensity: 2.5
+  pulseGlow: 0
   pulseSpeed: 2
   minimumBrightness: 0.9
   maximumBrightness: 5
@@ -366422,15 +366425,16 @@ MonoBehaviour:
   stoneObject: {fileID: 913487150}
   playerCamera: {fileID: 1089991702}
   outlineShader: {fileID: 4800000, guid: bf121e7eb9102364f8462e9783b4a2a2, type: 3}
-  stereoOutlineShader: {fileID: 4800000, guid: c90fd4fd71ab417a924463a6234353f5, type: 3}
+  stereoOutlineShader: {fileID: 0}
+  stereoGlowMaterial: {fileID: 2100000, guid: 4fdef91012b6444aade91156749a64c0, type: 2}
   showInSceneView: 1
   sceneViewFlipMaskY: 1
   flipMaskY: 1
   glowColor: {r: 0.5019608, g: 0.111069754, b: 0.011764707, a: 1}
   outlineWidth: 1.35
   glowRadius: 8
-  glowIntensity: 1.5
-  pulseGlow: 1
+  glowIntensity: 2.5
+  pulseGlow: 0
   pulseSpeed: 2
   minimumBrightness: 0.9
   maximumBrightness: 5
@@ -424953,7 +424957,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2112589914}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0.51}
+  m_LocalPosition: {x: 0, y: 0, z: -0.025}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1136871412}

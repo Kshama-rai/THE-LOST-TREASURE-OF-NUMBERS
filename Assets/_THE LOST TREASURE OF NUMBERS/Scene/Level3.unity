@@ -6119,7 +6119,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 6
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -19908,7 +19908,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 28755584}
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.19521487, y: 2.1624737, z: -151.3485}
+  m_LocalPosition: {x: -0.19521487, y: 2.1624737, z: -151.3235}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 789322676}
@@ -61325,7 +61325,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 128020436}
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.19483936, y: 2.6415024, z: -151.94023}
+  m_LocalPosition: {x: -0.19483936, y: 2.6415024, z: -151.91523}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 486198425}
@@ -67249,7 +67249,7 @@ Transform:
   m_GameObject: {fileID: 180591229}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -1.1650001, y: 4.125, z: -0.2}
-  m_LocalScale: {x: 0.07, y: 3.0900002, z: 0.04}
+  m_LocalScale: {x: 0.07, y: 2.96, z: 0.04}
   m_Children: []
   m_Father: {fileID: 1362862537}
   m_RootOrder: 5
@@ -78610,7 +78610,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 6
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -99249,7 +99249,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 6
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -128580,7 +128580,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &321423100
 Transform:
   m_ObjectHideFlags: 0
@@ -133465,7 +133465,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &325223192
 Transform:
   m_ObjectHideFlags: 0
@@ -153895,7 +153895,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 381618895}
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.195526, y: 3.5995617, z: -153.1378}
+  m_LocalPosition: {x: -0.195526, y: 3.5995617, z: -153.1128}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 1729394523}
@@ -166503,7 +166503,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 10
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -170361,7 +170361,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 428755801}
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.19547296, y: 3.1205316, z: -152.53902}
+  m_LocalPosition: {x: -0.19547296, y: 3.1205316, z: -152.51402}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 371388944}
@@ -181811,7 +181811,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 10
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -197245,7 +197245,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 6
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -249745,7 +249745,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &744470412
 Transform:
   m_ObjectHideFlags: 0
@@ -328423,7 +328423,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1011515635
 Transform:
   m_ObjectHideFlags: 0
@@ -354352,7 +354352,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1094075087}
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.19521499, y: 1.1942173, z: -150.14388}
+  m_LocalPosition: {x: -0.19521499, y: 1.1942173, z: -150.11888}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 1343148364}
@@ -375969,7 +375969,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1193307216}
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.19485599, y: 4.0785913, z: -153.73659}
+  m_LocalPosition: {x: -0.19485599, y: 4.0785913, z: -153.71159}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 1557058172}
@@ -423355,7 +423355,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1351769913}
   m_LocalRotation: {x: -0, y: 1, z: -0, w: -0.00000004371139}
-  m_LocalPosition: {x: -1.6500001, y: 5.225, z: 5.15}
+  m_LocalPosition: {x: -1.6500001, y: 5.225, z: 5.18}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 4807952238279220041}
@@ -424342,7 +424342,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1388978788}
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.19521487, y: 1.6834444, z: -150.74971}
+  m_LocalPosition: {x: -0.19521487, y: 1.6834444, z: -150.72471}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 1462340324}
@@ -429851,7 +429851,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1416005738}
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.19474205, y: 4.0799356, z: -153.71663}
+  m_LocalPosition: {x: -0.19474205, y: 4.0799356, z: -153.69163}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 2034127374}
@@ -435513,7 +435513,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1453194222
 Transform:
   m_ObjectHideFlags: 0
@@ -451264,7 +451264,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1513394751
 Transform:
   m_ObjectHideFlags: 0
@@ -456396,7 +456396,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1520771557
 Transform:
   m_ObjectHideFlags: 0
@@ -463974,7 +463974,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 10
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -488027,7 +488027,7 @@ Transform:
   m_GameObject: {fileID: 1756639299}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 1.1650001, y: 4.125, z: -0.2}
-  m_LocalScale: {x: 0.07, y: 3.0900002, z: 0.04}
+  m_LocalScale: {x: 0.07, y: 2.96, z: 0.04}
   m_Children: []
   m_Father: {fileID: 1362862537}
   m_RootOrder: 6
@@ -500193,7 +500193,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 10
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -525931,7 +525931,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1923649884
 Transform:
   m_ObjectHideFlags: 0
@@ -624941,6 +624941,10 @@ PrefabInstance:
     - target: {fileID: 7458727147666771369, guid: 81571645dc5cc854183394bf46d53654,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4045263037192125893, guid: 81571645dc5cc854183394bf46d53654, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -760893,6 +760897,10 @@ PrefabInstance:
       propertyPath: m_AdditionalShaderChannelsFlag
       value: 25
       objectReference: {fileID: 0}
+    - target: {fileID: 4230347340792519426, guid: 7f83bb5c5d4e3d043a8842d140e5b0c5, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7f83bb5c5d4e3d043a8842d140e5b0c5, type: 3}
 --- !u!224 &2940304539987882476 stripped
@@ -761758,6 +761766,10 @@ PrefabInstance:
       propertyPath: m_AdditionalShaderChannelsFlag
       value: 25
       objectReference: {fileID: 0}
+    - target: {fileID: 2742692487916219470, guid: b77771b62e9426640ba537b727f04a38, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b77771b62e9426640ba537b727f04a38, type: 3}
 --- !u!1 &4807952238279220035 stripped
@@ -762246,6 +762258,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -1044.3
       objectReference: {fileID: 0}
+    - target: {fileID: 739276444692031847, guid: 08c52214a3654c04bab604d84a1033cd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 08c52214a3654c04bab604d84a1033cd, type: 3}
 --- !u!1 &5847785567178742977 stripped
@@ -762472,6 +762488,10 @@ PrefabInstance:
         type: 3}
       propertyPath: m_AdditionalShaderChannelsFlag
       value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 6677718354281230528, guid: f30bfa331e60f5e46b7ed07630f6b596, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f30bfa331e60f5e46b7ed07630f6b596, type: 3}
@@ -763149,7 +763169,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     randomizeRotationDirection: 0
-    maxNumParticles: 1000
+    maxNumParticles: 24
     size3D: 0
     rotation3D: 0
     gravityModifier:
@@ -763414,7 +763434,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 10
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -767912,7 +767932,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     randomizeRotationDirection: 0
-    maxNumParticles: 1000
+    maxNumParticles: 24
     size3D: 0
     rotation3D: 0
     gravityModifier:
@@ -768177,7 +768197,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 6
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -772707,7 +772727,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     randomizeRotationDirection: 0
-    maxNumParticles: 1000
+    maxNumParticles: 24
     size3D: 0
     rotation3D: 0
     gravityModifier:
@@ -772972,7 +772992,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 10
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -777470,7 +777490,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     randomizeRotationDirection: 0
-    maxNumParticles: 1000
+    maxNumParticles: 24
     size3D: 0
     rotation3D: 0
     gravityModifier:
@@ -777735,7 +777755,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 15
+      scalar: 6
       minScalar: 10
       maxCurve:
         serializedVersion: 2
