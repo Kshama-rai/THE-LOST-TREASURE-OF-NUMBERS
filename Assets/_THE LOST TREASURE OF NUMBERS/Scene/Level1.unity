@@ -161031,6 +161031,7 @@ GameObject:
   m_Component:
   - component: {fileID: 748335079}
   - component: {fileID: 748335078}
+  - component: {fileID: 8742951200000041050}
   m_Layer: 0
   m_Name: ..........................timeline....................................
   m_TagString: Untagged
@@ -484893,3 +484894,16 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4469744335910479373}
   m_Mesh: {fileID: 1225100916109620733, guid: 102c43adc2557df4485d892a236a8ffa, type: 3}
+--- !u!114 &8742951200000041050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 748335077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5034e5e04a704452b9d61485a6db3949, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  captureCamera: {fileID: 1089991702}

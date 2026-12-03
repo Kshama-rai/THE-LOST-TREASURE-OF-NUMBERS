@@ -191,8 +191,8 @@ namespace qwr
 				float inner_diameter = 2.0f * Mathf.Tan(inner_half_angle_radians);
 				float outer_diameter = 2.0f * Mathf.Tan(outer_half_angle_radians);
 
-				if (isHovering)
-				{
+            if (isHovering && ExitMenu.instance != null && ExitMenu.instance.IsQuitPanelOpen)
+            {
 					reticleInnerDiameter = inner_diameter;
 					reticleOuterDiameter = outer_diameter;
 				}

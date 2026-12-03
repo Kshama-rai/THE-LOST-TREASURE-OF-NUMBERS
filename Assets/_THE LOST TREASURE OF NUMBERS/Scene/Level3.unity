@@ -25274,7 +25274,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &40225190
 Transform:
   m_ObjectHideFlags: 0
@@ -149599,7 +149599,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &377981658
 Transform:
   m_ObjectHideFlags: 0
@@ -159624,7 +159624,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &396581619
 Transform:
   m_ObjectHideFlags: 0
@@ -312287,7 +312287,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &915374355
 Transform:
   m_ObjectHideFlags: 0
@@ -387293,7 +387293,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1210804208
 Transform:
   m_ObjectHideFlags: 0
@@ -482952,7 +482952,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1709803069
 Transform:
   m_ObjectHideFlags: 0
@@ -510480,6 +510480,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1843301213}
   - component: {fileID: 1843301212}
+  - component: {fileID: 8742951200000041062}
   - component: {fileID: 8742951200000041021}
   - component: {fileID: 8742951200000041022}
   - component: {fileID: 1843301211}
@@ -545415,7 +545416,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2007919030
 Transform:
   m_ObjectHideFlags: 0
@@ -560760,7 +560761,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2051281753
 Transform:
   m_ObjectHideFlags: 0
@@ -841184,3 +841185,21 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_ShadowRadius: 0
   m_ShadowAngle: 0
+--- !u!20 &8742951200000041061 stripped
+Camera:
+  m_CorrespondingSourceObject: {fileID: 8122154771231423073, guid: 03305929a70fcc445b8a4e9cc79c8e39, type: 3}
+  m_PrefabInstance: {fileID: 407849756}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8742951200000041062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843301210}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5034e5e04a704452b9d61485a6db3949, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  captureCamera: {fileID: 8742951200000041061}
